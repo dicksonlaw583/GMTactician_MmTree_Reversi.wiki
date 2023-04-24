@@ -4,7 +4,7 @@
 
 - Calling `randomize()` (for choosing which player is black)
 - Self-test the main `ReversiState` class
-- Test-build a `ReversiMmTree` of depth 4 (hack for Runtime 2.3.0.401 to avoid garbage collector crash) 
+- Test-build a `ReversiMmTree` of depth 4
 - Setting up 15-20 instances of the background animation helper `obj_background_symbol` (which will persist throughout the game as decor and also as proof that the Minimax daemon is non-blocking)
 - Initializing `global.mmPlies`
 - Initializing the `global.userIsAi` and `global.userName` arrays, which describes the identity of the players
